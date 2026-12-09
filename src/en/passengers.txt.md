@@ -17,7 +17,7 @@ This file contains information concerning users who can use the transport networ
 | passenger_firstname       |  **Mandatory** |  **255** | Passenger first name                                                                              |
 | passenger_lastname        |  **Mandatory** |  **255** | Passenger last name                                                                               |
 | passenger_gender_title    |  Optional       |  **30**  | Passenger title. It can be any text (example: Mrs, Miss, Mr...).                                  |
-| passenger_dateofbirth     |  Optional       |   -  | Passenger birthdate in format [YYYYMMDD](types.html#Dates)                                        |
+| passenger_dateofbirth     |  **Mandatory** |   -  | Passenger birthdate in format [YYYYMMDD](types.html#Dates)                                        |
 | passenger_gender          |  Optional       |   -  | Passener gender. Accepted values: 0 = prefer not to say, 1 = male, 2 = female                     |
 | passenger_email           |  Optional       |  **255** | Email                                                                                             |
 | passenger_mobile_phone    |  Optional       |  **255** | Mobile phone [in international format](types.html)                                                |
